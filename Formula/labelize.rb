@@ -7,22 +7,22 @@
 class Labelize < Formula
   desc "Turn ZPL/EPL into pixels — label rendering, simplified."
   homepage "https://github.com/GOODBOY008/labelize"
-  version "1.16.6"
+  version "1.16.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.6/labelize-aarch64-apple-darwin.tar.gz"
-      sha256 "d8dd23f922b8084c5a91a31759d56ff91de65f104ba4062063232cf7ad533bdf"
+      url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.7/labelize-aarch64-apple-darwin.tar.gz"
+      sha256 "d10dd00159526b754bec040efc0f8a3496315ecc7eaaea3fe5ef2c750bfa5c3e"
     else
-      url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.6/labelize-x86_64-apple-darwin.tar.gz"
-      sha256 "1ca9006f44eab4cf2e9bd2cf9cf64139cca39ec2e52a61d0a25a1ef0665a616b"
+      url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.7/labelize-x86_64-apple-darwin.tar.gz"
+      sha256 "e2139e37d2df91c576b52ee757f41b32c573fec2990ef13d9322c75bd3d053eb"
     end
   end
 
   on_linux do
-    url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.6/labelize-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "bbdaa9d2fb2f49c0b82a65b6cdfdcb8aba85f8d550e598540804c063f8555633"
+    url "https://github.com/GOODBOY008/labelize/releases/download/v1.16.7/labelize-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "bc6e241fc897378e368dffd726d100a84ed1a30457e5c637dcff1602120a4308"
   end
 
   def install
